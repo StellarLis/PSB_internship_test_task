@@ -17,6 +17,12 @@ dependencies {
     testImplementation 'org.assertj:assertj-core:4.0.0-M1'
     // Source: https://mvnrepository.com/artifact/com.codeborne/selenide
     implementation 'com.codeborne:selenide:7.16.0'
+    // Source: https://mvnrepository.com/artifact/org.projectlombok/lombok
+    implementation 'org.projectlombok:lombok:1.18.46'
+    compileOnly 'org.projectlombok:lombok:1.18.46'
+    annotationProcessor 'org.projectlombok:lombok:1.18.46'
+    testCompileOnly 'org.projectlombok:lombok:1.18.46'
+    testAnnotationProcessor 'org.projectlombok:lombok:1.18.46'
 }
 
 test {

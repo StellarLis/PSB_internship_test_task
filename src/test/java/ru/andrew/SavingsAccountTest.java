@@ -7,6 +7,8 @@ import ru.andrew.pages.savings_page.CardApplicationForm;
 import ru.andrew.pages.savings_page.ProcentsTable;
 import ru.andrew.pages.savings_page.SavingsPage;
 
+import java.time.Month;
+
 public class SavingsAccountTest {
 
     @Test
@@ -29,8 +31,21 @@ public class SavingsAccountTest {
         CardApplicationForm cardApplicationForm = savingsPage
                 .scrollToCardAppicationHeader()
                 .getCardApplicationForm();
+
+        CardApplicationForm.FormData formData = CardApplicationForm.FormData.builder()
+                .surname("Косолапов")
+                .name("Андрей")
+                .patronymics("Павлович")
+                .sex(CardApplicationForm.Sex.MALE)
+                .year(2006)
+                .month(Month.NOVEMBER)
+                .numberOfBirth(10)
+                .citizenship(CardApplicationForm.Citizenship.RF)
+                .phoneNumber("+79999999999")
+                .build();
+
         cardApplicationForm
-                .fillInForm()
+                .fillInForm(formData)
                 .screenshotForm();
     }
 }
