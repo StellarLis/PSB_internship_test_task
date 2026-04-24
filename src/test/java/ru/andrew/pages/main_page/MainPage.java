@@ -5,7 +5,7 @@ import com.codeborne.selenide.SelenideElement;
 import static com.codeborne.selenide.Selenide.*;
 
 public class MainPage {
-    private final SelenideElement savingsButton = $(".desktop-menu li:nth-child(7)");
+    private final SelenideElement savingsButton = $x("//span[normalize-space()='Накопительные счета']/ancestor::li"); // Накопительные счета
     public final SavingsMenu savingsMenu = new SavingsMenu();
 
     public MainPage openPage() {

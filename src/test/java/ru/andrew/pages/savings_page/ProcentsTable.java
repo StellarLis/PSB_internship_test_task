@@ -1,8 +1,6 @@
 package ru.andrew.pages.savings_page;
 
-import com.codeborne.selenide.Condition;
 import com.codeborne.selenide.SelenideElement;
-import static org.assertj.core.api.Assertions.*;
 
 import static com.codeborne.selenide.Selenide.*;
 
